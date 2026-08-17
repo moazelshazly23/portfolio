@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Moaz Mahmoud ElShazly — Frontend Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Moaz Mahmoud ElShazly is a Frontend Developer and Machine Intelligence student at Menoufia National University, building modern, responsive, and user-friendly web applications with HTML, CSS, JavaScript and Bootstrap."
+    />
+    <meta
+      name="keywords"
+      content="Moaz ElShazly, Frontend Developer, Web Developer, HTML CSS JavaScript, Portfolio, Menoufia University"
+    />
+    <meta name="author" content="Moaz Mahmoud ElShazly" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Moaz Mahmoud ElShazly — Frontend Developer"
+    />
+    <meta
+      property="og:description"
+      content="Frontend Developer &amp; Machine Intelligence student crafting modern, responsive web experiences."
+    />
+    <meta property="og:image" content="assets/images/profile.svg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS animation library -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__mark">&lt;M/&gt;</div>
+      <div class="loader__bar"><span></span></div>
+    </div>
+
+    <!-- Custom cursor glow -->
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar" id="navbar">
+      <div class="navbar__inner">
+        <a href="#home" class="navbar__logo" aria-label="Moaz ElShazly, home">
+          <span class="navbar__logo-bracket">&lt;</span>Moaz<span
+            class="navbar__logo-bracket"
+            >/&gt;</span
+          >
+        </a>
+
+        <nav class="navbar__tabs" id="navTabs" aria-label="Primary">
+          <a href="#home" class="navtab is-active" data-file="home.html">
+            home
+          </a>
+
+          <a href="#about" class="navtab" data-file="about.js"> about </a>
+
+          <a href="#skills" class="navtab" data-file="skills.json"> skills </a>
+
+          <a href="#projects" class="navtab" data-file="projects.tsx">
+            projects
+          </a>
+
+          <a href="#education" class="navtab" data-file="education.md">
+            education
+          </a>
+
+          <a href="#contact" class="navtab" data-file="contact.sh"> contact </a>
+        </nav>
+
+        <a href="Moaz_ElShazly_CV.pdf" download class="navbar__cta">
+          <i class="fa-solid fa-download"></i>
+          <span>Resume</span>
+        </a>
+
+        <button
+          class="navbar__burger"
+          id="burger"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+        <a href="#home" class="mobile-menu__link">home.html</a>
+        <a href="#about" class="mobile-menu__link">about.js</a>
+        <a href="#skills" class="mobile-menu__link">skills.json</a>
+        <a href="#technologies" class="mobile-menu__link">stack.yml</a>
+        <a href="#projects" class="mobile-menu__link">projects.tsx</a>
+        <a href="#education" class="mobile-menu__link">education.md</a>
+        <a href="#certificates" class="mobile-menu__link"> certificates.log </a>
+        <a href="#contact" class="mobile-menu__link">contact.sh</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" id="home">
+        <div class="hero__bg" aria-hidden="true">
+          <div class="hero__grid"></div>
+          <div class="hero__orb hero__orb--1"></div>
+          <div class="hero__orb hero__orb--2"></div>
+        </div>
+
+        <div class="container hero__inner">
+          <div class="hero__content" data-aos="fade-up">
+            <p class="eyebrow">
+              <span class="eyebrow__dot"></span>
+              Hello, I'm
+            </p>
+
+            <h1 class="hero__name">
+              Moaz Mahmoud<br />
+              <span class="gradient-text">ElShazly</span>
+            </h1>
+
+            <p class="hero__role">
+              <span id="typedRole">Frontend Developer</span>
+              <span class="cursor-blink">|</span>
+            </p>
+
+            <p class="hero__lede">
+              Machine Intelligence student at Menoufia National University,
+              building responsive, elegant interfaces with HTML, CSS, JavaScript
+              &amp; Bootstrap — one real-world project at a time.
+            </p>
+
+            <div class="hero__actions">
+              <a
+                href="Moaz_ElShazly_CV.pdf"
+                download
+                class="btn btn--primary"
+              >
+                <i class="fa-solid fa-download"></i>
+                Download CV
+              </a>
+
+              <a href="#contact" class="btn btn--ghost">
+                <i class="fa-regular fa-paper-plane"></i>
+                Contact Me
+              </a>
+
+              <a href="#projects" class="btn btn--text">
+                View Projects
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="hero__social">
+              <a
+                href="https://github.com/moazelshazly23"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/moaz-mahmoud-89b793413/"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <a href="mailto:moazmahmoudelshazly@gmail.com" aria-label="Email">
+                <i class="fa-regular fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__visual" data-aos="fade-left" data-aos-delay="150">
+            <div class="hero__photo-frame">
+              <img
+                src="images/Moaz.png"
+                alt="Portrait of Moaz Mahmoud ElShazly"
+                class="hero__photo"
+              />
+
+              <div class="hero__photo-glow"></div>
+            </div>
+
+            <div
+              class="hero__terminal"
+              role="img"
+              aria-label="Terminal window showing developer status"
+            >
+              <div class="terminal__bar">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+                <span class="terminal__title">status</span>
+              </div>
+
+              <div class="terminal__body">
+                <p>
+                  <span class="prompt">$</span>
+                  whoami
+                </p>
+
+                <p class="out">moaz_elshazly — frontend_developer</p>
+
+                <p>
+                  <span class="prompt">$</span>
+                  role
+                </p>
+
+                <p class="out">Machine Intelligence Student</p>
+
+                <p>
+                  <span class="prompt">$</span>
+                  status
+                </p>
+
+                <p class="out out--accent">
+                  Open to opportunities
+                  <span class="pulse-dot"></span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a
+          href="#about"
+          class="scroll-cue"
+          aria-label="Scroll to About section"
+        >
+          <span>Scroll</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </a>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section class="section" id="about">
+        <div class="container">
+          <p class="section__eyebrow" data-aos="fade-up">about me</p>
+
+          <h2 class="section__title" data-aos="fade-up">
+            A closer look at who I am
+          </h2>
+
+          <div class="about__grid">
+            <div class="about__text" data-aos="fade-up" data-aos-delay="100">
+              <p>
+                Hi, I'm
+                <strong>Moaz Mahmoud ElShazly</strong>, a Machine Intelligence
+                student at Menoufia National University and an aspiring Frontend
+                Developer.
+              </p>
+
+              <p>
+                I enjoy building responsive, modern, and user-friendly websites
+                using HTML, CSS, JavaScript, and Bootstrap. I'm continuously
+                improving my skills by building real-world projects and learning
+                modern web technologies.
+              </p>
+
+              <p>
+                My goal is to become a professional Frontend Developer and
+                create high-quality web applications with excellent user
+                experiences.
+              </p>
+
+              <div class="about__cards">
+                <div class="mini-card">
+                  <i class="fa-solid fa-graduation-cap"></i>
+
+                  <div>
+                    <span class="mini-card__label"> Education </span>
+
+                    <span class="mini-card__value">
+                      Machine Intelligence, Menoufia National University
+                    </span>
+                  </div>
+                </div>
+
+                <div class="mini-card">
+                  <i class="fa-solid fa-bullseye"></i>
+
+                  <div>
+                    <span class="mini-card__label"> Career Objective </span>
+
+                    <span class="mini-card__value">
+                      Become a professional Frontend Developer building modern,
+                      responsive web apps
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about__stats" data-aos="fade-up" data-aos-delay="200">
+              <div class="stat-card">
+                <span class="stat-card__num" data-count="4">0</span>
+
+                <span class="stat-card__plus"> + </span>
+
+                <span class="stat-card__label"> Projects Built </span>
+              </div>
+
+              <div class="stat-card">
+                <span class="stat-card__num" data-count="8">0</span>
+
+                <span class="stat-card__plus"> + </span>
+
+                <span class="stat-card__label"> Core Skills </span>
+              </div>
+
+              <div class="stat-card">
+                <span class="stat-card__num" data-count="100">0</span>
+
+                <span class="stat-card__plus"> % </span>
+
+                <span class="stat-card__label"> Commitment </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SKILLS ===================== -->
+      <section class="section section--alt" id="skills">
+        <div class="container">
+          <p class="section__eyebrow" data-aos="fade-up">skills</p>
+
+          <h2 class="section__title" data-aos="fade-up">
+            What I bring to the table
+          </h2>
+
+          <div class="skills" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill">
+              <div class="skill__head">
+                <span>HTML5</span>
+                <span class="skill__pct">95%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="95"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill__head">
+                <span>CSS3</span>
+                <span class="skill__pct">90%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="90"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill__head">
+                <span>JavaScript</span>
+                <span class="skill__pct">80%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="80"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill__head">
+                <span>Bootstrap</span>
+                <span class="skill__pct">88%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="88"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill__head">
+                <span>Responsive Design</span>
+                <span class="skill__pct">92%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="92"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill__head">
+                <span>Git</span>
+                <span class="skill__pct">85%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill__head">
+                <span>GitHub</span>
+                <span class="skill__pct">85%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill__head">
+                <span>Problem Solving</span>
+                <span class="skill__pct">90%</span>
+              </div>
+
+              <div class="skill__track">
+                <div class="skill__fill" data-width="90"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TECHNOLOGIES ===================== -->
+      <section class="section" id="technologies">
+        <div class="container">
+          <p class="section__eyebrow" data-aos="fade-up">stack</p>
+
+          <h2 class="section__title" data-aos="fade-up">
+            Tools &amp; technologies
+          </h2>
+
+          <div class="tech-grid" data-aos="fade-up" data-aos-delay="100">
+            <div class="tech-card">
+              <i class="fa-brands fa-html5"></i>
+              <span>HTML</span>
+            </div>
+
+            <div class="tech-card">
+              <i class="fa-brands fa-css3-alt"></i>
+              <span>CSS</span>
+            </div>
+
+            <div class="tech-card">
+              <i class="fa-brands fa-js"></i>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="tech-card">
+              <i class="fa-brands fa-bootstrap"></i>
+              <span>Bootstrap</span>
+            </div>
+
+            <div class="tech-card">
+              <i class="fa-brands fa-git-alt"></i>
+              <span>Git</span>
+            </div>
+
+            <div class="tech-card">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </div>
+
+            <div class="tech-card">
+              <i class="fa-solid fa-code"></i>
+              <span>VS Code</span>
+            </div>
+
+            <div class="tech-card">
+              <i class="fa-brands fa-figma"></i>
+              <span>Figma</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===================== PROJECTS ===================== -->
+      <section class="section section--alt" id="projects">
+        <div class="container">
+          <p class="section__eyebrow" data-aos="fade-up">projects.tsx</p>
+
+          <h2 class="section__title" data-aos="fade-up">Featured projects</h2>
+
+          <p class="section__sub" data-aos="fade-up" data-aos-delay="50">
+            A selection of real-world projects I've built while learning and
+            practicing frontend development.
+          </p>
+
+          <!-- PROJECT FILTERS -->
+          <div class="filters" data-aos="fade-up" data-aos-delay="100">
+            <button class="filter-btn is-active" data-filter="all">All</button>
+
+            <button class="filter-btn" data-filter="ui">UI / Design</button>
+
+            <button class="filter-btn" data-filter="app">Apps</button>
+          </div>
+
+          <!-- PROJECTS GRID -->
+          <div class="projects-grid">
+            <!-- ===================== SHOEZONE ===================== -->
+            <article
+              class="project-card"
+              data-category="app"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="project-card__media">
+                <img
+                  src="Shoezone.png"
+                  alt="ShoeZone Website preview"
+                  loading="lazy"
+                />
+
+                <div class="project-card__overlay">
+                  <a
+                    href="https://github.com/moazelshazly23/ShoeZone-website"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View ShoeZone code on GitHub"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/ShoeZone-website/"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View ShoeZone live demo"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-card__body">
+                <h3>ShoeZone</h3>
+
+                <p>
+                  A modern shoe e-commerce frontend with a responsive product
+                  browsing experience and a clean, user-focused interface.
+                </p>
+
+                <div class="project-card__tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <div class="project-card__actions">
+                  <a
+                    href="https://github.com/moazelshazly23/ShoeZone-website"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--ghost"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/ShoeZone-website/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--primary"
+                  >
+                    Live Demo
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- ===================== ZAMAN ===================== -->
+            <article
+              class="project-card"
+              data-category="ui"
+              data-aos="fade-up"
+              data-aos-delay="150"
+            >
+              <div class="project-card__media">
+                <img
+                  src="Zaman.png"
+                  alt="Zaman Website preview"
+                  loading="lazy"
+                />
+
+                <div class="project-card__overlay">
+                  <a
+                    href="https://github.com/moazelshazly23/zaman-frontend"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View Zaman code on GitHub"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/zaman-frontend/"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View Zaman live demo"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-card__body">
+                <h3>Zaman</h3>
+
+                <p>
+                  A modern brand website focused on responsive layouts, clean
+                  visual presentation, and a smooth browsing experience.
+                </p>
+
+                <div class="project-card__tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <div class="project-card__actions">
+                  <a
+                    href="https://github.com/moazelshazly23/zaman-frontend"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--ghost"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/zaman-frontend/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--primary"
+                  >
+                    Live Demo
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- ===================== BURGER RESTAURANT ===================== -->
+            <article
+              class="project-card"
+              data-category="ui"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="project-card__media">
+                <img
+                  src="Burger.png"
+                  alt="Burger Restaurant Website preview"
+                  loading="lazy"
+                />
+
+                <div class="project-card__overlay">
+                  <a
+                    href="https://github.com/moazelshazly23/burger-restaurant"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View Burger Restaurant code on GitHub"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/burger-restaurant/"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View Burger Restaurant live demo"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-card__body">
+                <h3>Burger Restaurant</h3>
+
+                <p>
+                  A responsive restaurant website designed for a food brand with
+                  an engaging layout and modern visual experience.
+                </p>
+
+                <div class="project-card__tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <div class="project-card__actions">
+                  <a
+                    href="https://github.com/moazelshazly23/burger-restaurant"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--ghost"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/burger-restaurant/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--primary"
+                  >
+                    Live Demo
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- ===================== GYM WEBSITE ===================== -->
+            <article
+              class="project-card"
+              data-category="app"
+              data-aos="fade-up"
+              data-aos-delay="250"
+            >
+              <div class="project-card__media">
+                <img
+                  src="GYM.png"
+                  alt="Gym Website preview"
+                  loading="lazy"
+                />
+
+                <div class="project-card__overlay">
+                  <a
+                    href="https://github.com/moazelshazly23/gym-website"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View Gym Website code on GitHub"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/gym-website/"
+                    target="_blank"
+                    rel="noopener"
+                    class="icon-btn"
+                    aria-label="View Gym Website live demo"
+                  >
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="project-card__body">
+                <h3>Gym Website</h3>
+
+                <p>
+                  A modern fitness website with a responsive interface designed
+                  to deliver a clear and engaging user experience.
+                </p>
+
+                <div class="project-card__tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <div class="project-card__actions">
+                  <a
+                    href="https://github.com/moazelshazly23/gym-website"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--ghost"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://moazelshazly23.github.io/gym-website/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn--sm btn--primary"
+                  >
+                    Live Demo
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- ===================== EDUCATION ===================== -->
+      <section class="section" id="education">
+        <div class="container">
+          <p class="section__eyebrow" data-aos="fade-up">education</p>
+
+          <h2 class="section__title" data-aos="fade-up">Education</h2>
+
+          <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline__item">
+              <div class="timeline__marker">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+
+              <div class="timeline__card">
+                <h3>Machine Intelligence</h3>
+
+                <p class="timeline__org">Menoufia National University</p>
+
+                <p>
+                  Studying Machine Intelligence while building a strong
+                  foundation in frontend web development through self-driven
+                  projects and continuous learning.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CERTIFICATES ===================== -->
+      <!--
+<section class="section section--alt" id="certificates">
+  <div class="container">
+
+    <p class="section__eyebrow" data-aos="fade-up">
+      certificates.log
+    </p>
+
+    <h2 class="section__title" data-aos="fade-up">
+      Certificates
+    </h2>
+
+    <p
+      class="section__sub"
+      data-aos="fade-up"
+      data-aos-delay="50"
+    >
+      Certifications will appear here as they're earned.
+    </p>
+
+    <div
+      class="cert-grid"
+      data-aos="fade-up"
+      data-aos-delay="100"
+    >
+
+      <div class="cert-card cert-card--placeholder">
+        <i class="fa-solid fa-award"></i>
+        <span>Certificate coming soon</span>
+      </div>
+
+      <div class="cert-card cert-card--placeholder">
+        <i class="fa-solid fa-award"></i>
+        <span>Certificate coming soon</span>
+      </div>
+
+      <div class="cert-card cert-card--placeholder">
+        <i class="fa-solid fa-award"></i>
+        <span>Certificate coming soon</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+-->
+
+      <!-- ===================== CONTACT ===================== -->
+      <section class="section" id="contact">
+        <div class="container">
+          <p class="section__eyebrow" data-aos="fade-up">contact</p>
+
+          <h2 class="section__title" data-aos="fade-up">
+            Let's build something together
+          </h2>
+
+          <p class="section__sub" data-aos="fade-up" data-aos-delay="50">
+            Have a project in mind or just want to say hi? My inbox is open.
+          </p>
+
+          <div class="contact__grid">
+            <!-- CONTACT INFORMATION -->
+            <div class="contact__info" data-aos="fade-up" data-aos-delay="100">
+              <!-- Phone -->
+              <a href="tel:+201552696208" class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+
+                <div>
+                  <span>Phone</span>
+                  <strong>+201552696208</strong>
+                </div>
+              </a>
+
+              <!-- Email -->
+              <a
+                href="mailto:moazmahmoudelshazly@gmail.com"
+                class="contact-item"
+              >
+                <i class="fa-regular fa-envelope"></i>
+
+                <div>
+                  <span>Email</span>
+                  <strong> moazmahmoudelshazly@gmail.com </strong>
+                </div>
+              </a>
+
+              <!-- Location -->
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+                  <span>Location</span>
+                  <strong>Tanta, Egypt</strong>
+                </div>
+              </div>
+
+              <!-- GitHub -->
+              <a
+                href="https://github.com/moazelshazly23"
+                target="_blank"
+                rel="noopener"
+                class="contact-item"
+              >
+                <i class="fa-brands fa-github"></i>
+
+                <div>
+                  <span>GitHub</span>
+
+                  <strong> github.com/moazelshazly23 </strong>
+                </div>
+              </a>
+
+              <!-- LinkedIn -->
+              <a
+                href="https://www.linkedin.com/in/moaz-mahmoud-89b793413/"
+                target="_blank"
+                rel="noopener"
+                class="contact-item"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+
+                <div>
+                  <span>LinkedIn</span>
+
+                  <strong> linkedin.com/in/moaz-mahmoud-89b793413 </strong>
+                </div>
+              </a>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <form
+              class="contact-form"
+              id="contactForm"
+              data-aos="fade-up"
+              data-aos-delay="200"
+              novalidate
+            >
+              <div class="form-row">
+                <div class="form-field">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder=" "
+                    required
+                  />
+
+                  <label for="name"> Your Name </label>
+                </div>
+
+                <div class="form-field">
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder=" "
+                    required
+                  />
+
+                  <label for="email"> Your Email </label>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder=" "
+                  required
+                />
+
+                <label for="subject"> Subject </label>
+              </div>
+
+              <div class="form-field">
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder=" "
+                  required
+                ></textarea>
+
+                <label for="message"> Message </label>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">
+                <span class="btn__label">
+                  <i class="fa-regular fa-paper-plane"></i>
+
+                  Send Message
+                </span>
+              </button>
+
+              <p
+                class="form-status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer__inner">
+
+    <a href="#home" class="navbar__logo">
+      <span class="navbar__logo-bracket">&lt;</span>
+      Moaz
+      <span class="navbar__logo-bracket">/&gt;</span>
+    </a>
+
+
+    <p class="footer__tag">
+      Frontend Developer · Machine Intelligence Student
+    </p>
+
+
+    <div class="footer__social">
+
+      <!-- GitHub -->
+      <a
+        href="https://github.com/moazelshazly23"
+        target="_blank"
+        rel="noopener"
+        aria-label="GitHub"
+      >
+        <i class="fa-brands fa-github"></i>
+      </a>
+
+
+      <!-- LinkedIn -->
+      <a
+        href="https://www.linkedin.com/in/moaz-mahmoud-89b793413/"
+        target="_blank"
+        rel="noopener"
+        aria-label="LinkedIn"
+      >
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+
+
+      <!-- Email -->
+      <a
+        href="mailto:moazmahmoudelshazly@gmail.com"
+        aria-label="Email"
+      >
+        <i class="fa-regular fa-envelope"></i>
+      </a>
+
+    </div>
+
+
+    <p class="footer__copy">
+      ©
+      <span id="year"></span>
+      Moaz Mahmoud ElShazly.
+      All rights reserved.
+    </p>
+
+  </div>
+</footer>
+
+
+<!-- ===================== SCROLL TO TOP ===================== -->
+<button
+  class="scroll-top"
+  id="scrollTop"
+  aria-label="Scroll to top"
+>
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+<!-- ===================== SCRIPTS ===================== -->
+
+<!-- AOS Animation Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+
+<!-- Main JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
