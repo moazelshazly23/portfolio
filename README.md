@@ -6,6 +6,7 @@ A responsive personal portfolio presenting my frontend projects, skills, educati
 
 ## Features
 
+- Client work section: live Arabic digital menus for restaurants and cafés (El Basha Grill, MADA Coffee, Kababgi Abu Mohamed, Burger House) with cart and WhatsApp ordering.
 - Project gallery with category filters and links to source code and live demos.
 - Responsive navigation, scroll animations, typing effects and animated skill bars.
 - Downloadable CV and direct contact links.
